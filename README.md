@@ -11,8 +11,7 @@ Final_Work/
   data/          # данные проекта
   sql/           # SQL DDL для PostgreSQL
   etl/           # Python ETL
-  docs/          # документация проекта
-  grafana/       # материалы BI-визуализации
+  screens/       # скриншоты BI-дашбордов
   README.md
   requirements.txt
 ```
